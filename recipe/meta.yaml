@@ -3,7 +3,7 @@
 
 package:
   name: r-rolocisccnbs
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 5595ffbf4fe92f3279c59e3b6a1e90a1ff7648149e343e1e2ff707266a811280
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
